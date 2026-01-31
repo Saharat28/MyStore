@@ -7,7 +7,7 @@ export default function App() {
   return (
     <View className="flex-1 bg-gray-100 pt-12">
       <Text className="text-3xl font-bold text-blue-600 text-center mb-4">
-        🎧 Headphone Store
+        Keyboard Store
       </Text>
 
       <ScrollView className="px-4">
